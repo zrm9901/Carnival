@@ -1,0 +1,384 @@
+
+cards.png
+size: 1024, 256
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+BlackBack
+  rotate: false
+  xy: 2, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+ClubsAce
+  rotate: false
+  xy: 2, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+ClubsEight
+  rotate: false
+  xy: 52, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+ClubsFive
+  rotate: false
+  xy: 2, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+ClubsFour
+  rotate: false
+  xy: 52, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+ClubsJack
+  rotate: false
+  xy: 102, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+ClubsKing
+  rotate: false
+  xy: 52, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+ClubsNine
+  rotate: false
+  xy: 102, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+ClubsQueen
+  rotate: false
+  xy: 152, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+ClubsSeven
+  rotate: false
+  xy: 102, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+ClubsSix
+  rotate: false
+  xy: 152, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+ClubsTen
+  rotate: false
+  xy: 202, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+ClubsThree
+  rotate: false
+  xy: 152, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+ClubsTwo
+  rotate: false
+  xy: 202, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+DiamondsAce
+  rotate: false
+  xy: 252, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+DiamondsEight
+  rotate: false
+  xy: 202, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+DiamondsFive
+  rotate: false
+  xy: 252, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+DiamondsFour
+  rotate: false
+  xy: 302, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+DiamondsJack
+  rotate: false
+  xy: 252, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+DiamondsKing
+  rotate: false
+  xy: 302, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+DiamondsNine
+  rotate: false
+  xy: 352, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+DiamondsQueen
+  rotate: false
+  xy: 302, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+DiamondsSeven
+  rotate: false
+  xy: 352, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+DiamondsSix
+  rotate: false
+  xy: 402, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+DiamondsTen
+  rotate: false
+  xy: 352, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+DiamondsThree
+  rotate: false
+  xy: 402, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+DiamondsTwo
+  rotate: false
+  xy: 452, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+HeartsAce
+  rotate: false
+  xy: 402, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+HeartsEight
+  rotate: false
+  xy: 452, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+HeartsFive
+  rotate: false
+  xy: 502, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+HeartsFour
+  rotate: false
+  xy: 452, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+HeartsJack
+  rotate: false
+  xy: 502, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+HeartsKing
+  rotate: false
+  xy: 552, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+HeartsNine
+  rotate: false
+  xy: 502, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+HeartsQueen
+  rotate: false
+  xy: 552, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+HeartsSeven
+  rotate: false
+  xy: 602, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+HeartsSix
+  rotate: false
+  xy: 552, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+HeartsTen
+  rotate: false
+  xy: 602, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+HeartsThree
+  rotate: false
+  xy: 652, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+HeartsTwo
+  rotate: false
+  xy: 602, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+RedBack
+  rotate: false
+  xy: 652, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+SpadesAce
+  rotate: false
+  xy: 702, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+SpadesEight
+  rotate: false
+  xy: 652, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+SpadesFive
+  rotate: false
+  xy: 702, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+SpadesFour
+  rotate: false
+  xy: 752, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+SpadesJack
+  rotate: false
+  xy: 702, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+SpadesKing
+  rotate: false
+  xy: 752, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+SpadesNine
+  rotate: false
+  xy: 802, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+SpadesQueen
+  rotate: false
+  xy: 752, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+SpadesSeven
+  rotate: false
+  xy: 802, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+SpadesSix
+  rotate: false
+  xy: 852, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+SpadesTen
+  rotate: false
+  xy: 802, 2
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+SpadesThree
+  rotate: false
+  xy: 852, 68
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+SpadesTwo
+  rotate: false
+  xy: 902, 134
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
